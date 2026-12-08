@@ -46,20 +46,37 @@ header img, footer img{
 header a, footer a{
   margin: auto auto;
   color: var(--accent1);
+  font-weight: bold;
+  text-decoration: none;
 }
 
 main{
   margin: 2.5%;
 }
-
-#hero{
+h4{
+  height: 35px;
+}
+#hero, #action1, #action2{
   display: grid;
   grid-template-columns: 50% 50%;
-  grid-template-rows: 80% 20%;
+  grid-template-rows: 15% 55% 30%;
 }
-#hero img{
+h4{
+  margin: 0 0;
+}
+#hero img, #action1 img, #action2 img{
   grid-row: 1/-1;
   width: 75%;
   margin: 10px auto;
   box-shadow: 5px 5px 5px  var(--accent2);
+}
+
+main a{
+  color: var(--accent1);
+  background-color: var(--primary);
+  border-radius: 15px;
+  margin: 25px 75px;
+  text-align: center;
+  font-weight: bold;
+  text-decoration: none;
 }
