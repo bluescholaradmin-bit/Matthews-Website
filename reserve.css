@@ -30,3 +30,36 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.6rem);
 }
 p { margin: 0; 
 }
+
+header, footer{
+  display: grid;
+  grid-template-columns: 15% 1fr 1fr;
+  background-color: var(--primary);
+  border:2px solid var(--primary) ;
+  /* border-radius: 15px; */
+}
+header img, footer img{
+  border-radius: 100px;
+  width: 60%;
+  margin: 10px auto;
+}
+header a, footer a{
+  margin: auto auto;
+  color: var(--accent1);
+}
+
+main{
+  margin: 2.5%;
+}
+
+#hero{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: 80% 20%;
+}
+#hero img{
+  grid-row: 1/-1;
+  width: 75%;
+  margin: 10px auto;
+  box-shadow: 5px 5px 5px  var(--accent2);
+}
